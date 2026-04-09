@@ -20,13 +20,31 @@ export function cleanData(
 
   // Step 1: Normalize column names
   const headerRemap: Record<string, string> = {}
+  const keepAlphaNumericOrUnderscore = (value: string) => {
+    let out = ''
+    for (const ch of value) {
+      if (ch === '_') {
+        out += ch
+        continue
+      }
+      if (/[0-9]/.test(ch)) {
+        out += ch
+        continue
+      }
+      // Works for Unicode letters (including Vietnamese): letters change under case conversion.
+      if (ch.toLocaleLowerCase('vi') !== ch.toLocaleUpperCase('vi')) {
+        out += ch
+      }
+    }
+    return out
+  }
+
   const normalizedHeaders = workingHeaders.map(h => {
-    const normalized = String(h)
+    const normalizedBase = String(h)
       .trim()
       .toLocaleLowerCase('vi')
       .replace(/\s+/g, '_')
-      .replace(/[^\p{L}\p{N}_]/gu, '')
-      || 'col'
+    const normalized = keepAlphaNumericOrUnderscore(normalizedBase) || 'col'
     if (normalized !== h) headerRemap[h] = normalized
     return normalized
   })
