@@ -1,0 +1,16 @@
+Name,Email,Phone,Age,City,Salary
+Alice Johnson,alice@example.com,(555) 123-4567,28,New York,75000
+Bob Smith,bob.smith@example.com,5559876543,34,Los Angeles,82000
+  Carol White  ,carol@example.com,(555) 246-8135,29,Chicago,68000
+David Brown,david-not-an-email,555-111-2222,41,Houston,91000
+Eve Davis,eve@example.com,(555) 333-4444,26,Phoenix,62000
+Frank Miller,frank@example.com,5557778888,38,Philadelphia,79000
+Alice Johnson,alice@example.com,(555) 123-4567,28,New York,75000
+Grace Lee,grace@example.com,(555) 444-5555,31,San Antonio,70000
+Henry Wilson,,5556667777,45,San Diego,95000
+Iris Taylor,iris@example.com,(555) 777-8888,27,Dallas,66000
+,,,,,
+Jack Anderson,jack@example.com,5558889999,52,San Jose,110000
+Karen Thomas,karen@notvalidemail,5551112222,33,Austin,73000
+Liam Jackson,liam@example.com,(555) 000-1111,twenty,Seattle,abc
+Mary Harris,mary@example.com,(555) 222-3333,39,Denver,84000
